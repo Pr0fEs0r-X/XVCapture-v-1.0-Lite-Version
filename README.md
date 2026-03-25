@@ -42,8 +42,16 @@ A diferencia de otros grabadores simples, XVCapture incluye un sistema de **sinc
 
 Este proyecto está bajo la Licencia MIT.
 
-## 👥 Créditos
+---
 
-**Desarrollado por:** [Tu Nombre / Link]
-**Empresa:** [Nombre de tu Empresa / Link]
-```
+## 👤 Autor y Empresa
+
+Desarrollado con fines educativos y de seguridad informática.
+
+*   **Creador:** [Rodolfo Hernandez Baz ](https://www.rodolfohbaz.info/)
+*   **Desarrollador Principal:** [Pr0fEs0r-X](https://github.com/Pr0fEs0r-X) 
+*   **Compañía:** [Rhino Forensic & Reverse toolkit v 1.0 ](https://rhinosecurity.xyz/)
+
+---
+
+
